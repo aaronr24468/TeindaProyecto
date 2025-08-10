@@ -1,0 +1,180 @@
+.containerRegister{
+    width: 100vw;
+    height: 100vh;
+    background: #FFF2EB;
+    display: grid;
+    place-content: center;
+    font-family: sans-serif;
+
+    .registerContent{
+        width: 600px;
+        height: auto;
+        box-shadow: 5px 5px 3px rgb(122, 122, 122),
+                    10px 10px 5px black,
+                    5px -3px 3px rgb(122, 122, 122),
+                    10px -5px 5px rgb(0, 0, 0);
+        border-radius: 15px;
+        border: 1px solid rgba(0, 0, 0, 0.252);
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        background: #FBFBFB;
+
+        .nameUser{
+            width: 100%;
+            height: auto;
+            padding: 5px;
+            display: grid;
+            place-content: center;
+            gap: 5px;
+
+            label{
+                font-size: 1.2rem;
+                text-align: center;
+            }
+
+            .inputData{
+                width: 510px;
+                height: 100%;
+                display: flex;
+                gap: 5px;
+
+                input{
+                    width: 250px;
+                    height: 30px;
+                    background: none;
+                    border: none;
+                    font-size: 0.9rem;
+                    box-shadow: 0 0 2px black;
+                    border-radius: 2px;
+                    outline: none;
+                    padding: 0 3px 0 3px;
+                }
+            }   
+        }
+
+        .birthD{
+            width: 600px;
+            height: auto;
+            display: grid;
+            place-content: center;
+            gap: 5px;
+
+            label{
+                font-size: 1.2rem;
+                text-align: center;
+            }
+
+            .birthData{
+                width: 510px;
+                height: auto;
+                display: flex;
+                gap: 5px;
+                
+                input{
+                    width: 100%;
+                    height: 30px;
+                    background: none;
+                    box-shadow: 0 0 3px black;
+                    outline: none;
+                    border: none;
+                    border-radius: 5px;
+                    padding: 0 3px 0 3px;
+                    font-size: 0.9rem;
+                    text-align: center;
+                }
+            }
+        }
+
+        .userData{
+            width: 600px;
+            height: auto;
+            display: grid;
+            place-content: center;
+            padding: 5px;
+            
+            label{
+                font-size: 1.2rem;
+                text-align: center;
+            }
+
+            .userData{
+                width: 510px;
+                height: auto;
+                display: flex;
+                gap: 3px;
+
+                input{
+                    width: 250px;
+                    height: 30px;
+                    background: none;
+                    border: none;
+                    outline: none;
+                    font-size: 0.9rem;
+                    box-shadow: 0 0 3px black;
+                    border-radius: 5px;
+                    padding: 0 3px 0 3px;
+                }
+
+                .pas{
+                    position: relative;
+
+                    .show{
+                        width: 25px;
+                        position: absolute;
+                        right: 5px;
+                        top: 2px;
+                    }
+                }
+            }
+        }
+        .btnRegister{
+            width: 100px;
+            aspect-ratio: 2.5;
+            border: none;
+            background: none;
+            border-radius: 10px;
+            position: relative;
+
+            &::before{
+                content: 'Register';
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                border-radius: 10px;
+                background: #295F98;
+                border: 1px solid #295F98;
+                z-index: 5;
+                cursor: pointer;
+                transition: bottom 0.1s linear;
+            }
+
+            &::after{
+                content: '';
+                width: 100%;
+                height: 100%;
+                background: #C0C9EE;
+                position: absolute;
+                bottom: -8px;
+                border: 1px solid #295F98;
+                left: 0;
+                border-radius: 10px;
+                z-index: 1;
+            }
+
+            &:hover::before{
+                bottom: -3px;
+            }
+            &:active::before{
+                bottom: -8px;
+            }
+        }
+    }
+}

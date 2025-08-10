@@ -1,0 +1,290 @@
+.mainContainer {
+    width: 100vw;
+    height: 100vh;
+
+    .searchId {
+        width: 100%;
+        height: 50px;
+        box-shadow: 0 2px 5px black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .headerContainer {
+            width: 100%;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+
+            .formData {
+                width: 40%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 10px;
+
+                .inputContainer {
+                    width: fit-content;
+                    height: 100%;
+                    display: flex;
+                    align-items: center;
+
+                    label {
+                        font-size: 1.1rem;
+                        font-weight: bold;
+
+                    }
+
+                    input {
+                        width: auto;
+                        height: 100%;
+                        padding: 0 0 0 5px;
+                    }
+                }
+
+                button {
+                    width: 40px;
+                    height: 100%;
+                    border-radius: 0 15px 15px 0;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border: none;
+
+                    img {
+                        width: 25px;
+                    }
+                }
+            }
+
+
+        }
+
+        .headerContainer[scrollE="true"] {
+            position: fixed;
+            top: -100%;
+            background: white;
+            z-index: 1000;
+            animation: scrollHeader 1s linear forwards;
+        }
+        
+
+    }
+
+
+
+    .containerProducts {
+        width: 100%;
+        height: auto;
+        padding: 50px 100px 50px 100px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        
+
+        .containerP {
+            box-shadow: 10px 10px 5px rgb(139, 139, 139),
+                11px 11px 5px rgb(0, 0, 0),
+                13px 13px 10px black;
+            width: 100%;
+            height: auto;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.357);
+
+            .formGD {
+                width: 100%;
+                height: auto;
+
+                .sectionData {
+                    width: 100%;
+                    height: 250px;
+                    display: flex;
+
+
+                    .photo {
+                        width: 250px;
+                        height: 250px;
+                        padding: 10px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        img {
+                            width: 250px;
+                            height: 100%;
+                            object-fit: contain;
+                        }
+                    }
+                }
+
+                .inputs {
+                    width: 100%;
+                    height: 100%;
+                    border: 1px solid black;
+                    display: grid;
+                    grid-template-areas:
+                        'name name name model model model'
+                        'color color color weight weight weight'
+                        'price price category category fabricant fabricant';
+                    grid-template-rows: 50px 50px 50px;
+                    gap: 20px;
+                    padding: 10px;
+
+                    input {
+                        padding: 0 0 0 5px;
+                        font-size: 1.2rem;
+                        font-family: sans-serif;
+                    }
+
+                    .name {
+                        grid-area: name;
+                    }
+
+                    .model {
+                        grid-area: model;
+                    }
+
+                    .color {
+                        grid-area: color;
+                    }
+
+                    .weight {
+                        grid-area: weight;
+                    }
+
+                    .price {
+                        grid-area: price;
+                    }
+
+                    .category {
+                        grid-area: category;
+                    }
+
+                    .fabricant {
+                        grid-area: fabricant;
+                    }
+
+
+                }
+
+                .textPhotos {
+                    width: 100%;
+                    height: 200px;
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+                    padding: 0 20px 0 0;
+
+                    .sectionDescription {
+                        width: 50%;
+                        height: 100%;
+                        padding: 10px;
+
+                        textarea {
+                            width: 100%;
+                            height: 100%;
+                            resize: none;
+                            padding: 5px;
+                            font-size: 1rem;
+                            scrollbar-width: thin;
+                        }
+                    }
+
+                    .photosSection {
+                        width: 50%;
+                        height: 100%;
+                        padding: 10px;
+
+                        .sliderPhotos {
+                            position: relative;
+                            width: 100%;
+                            height: 100%;
+
+                            .btnSlider {
+                                width: 20px;
+                                height: 100%;
+                                position: absolute;
+                                border: none;
+                                background: none;
+                                box-shadow: 0 0 2px black;
+                                display: none;
+
+                                &:hover {
+                                    box-shadow: 0 0 5px black;
+                                }
+
+                                &:active {
+                                    box-shadow: 0 0 10px black;
+                                }
+                            }
+
+                            .right {
+                                right: -20px;
+                                border-radius: 0 10px 10px 0;
+                            }
+
+                            .left {
+                                left: -20px;
+                                border-radius: 10px 0 0 10px;
+                            }
+
+                            .photosSection {
+                                width: 100%;
+                                height: 100%;
+                                box-shadow: 0 0 2px black;
+                                display: flex;
+                                align-items: center;
+                                scrollbar-width: thin;
+                                overflow-x: scroll;
+                                overflow-y: hidden;
+                                gap: 40px;
+
+
+                                img {
+                                    width: 130px;
+                                    height: 100%;
+                                    object-fit: contain;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .btnEnter {
+                    width: 100%;
+                    height: auto;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    #identificator {
+                        display: none;
+                    }
+
+                    button {
+                        width: fit-content;
+                        padding: 0 5px 0 5px;
+                        height: 30px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@keyframes scrollHeader {
+    0% {
+        top: -100%;
+    }
+    50%{
+        top: -5%;
+    }
+    100% {
+        top: 0%;
+    }
+}
+

@@ -1,0 +1,102 @@
+.containerLogin{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .loginMain{
+        width: 600px;
+        height: 700px;
+        box-shadow: 0 0 5px rgb(2, 2, 2);
+        border-radius: 20px;
+        padding: 100px 50px 150px 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: column;
+
+        h1{
+            font-family: sans-serif;
+            text-shadow: 2px 2px 3px rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+        }
+
+        .inputInfo{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 20px;
+
+            .inputD{
+                width: 70%;
+                height: 40px;
+                border-bottom: 2px solid rgb(0, 0, 0);
+                border-radius: 10px;
+                position: relative;
+
+                input{
+                    width: 100%;
+                    height: 100%;
+                    border: none;
+                    outline: none;
+                    padding: 0 10px 0 10px;
+                    background: none;
+                    font-family: sans-serif;
+                    color: rgb(0, 0, 0);
+                    font-size: 1.1rem;
+                }
+                .eyeImg{
+                    width: 25px;
+                    position: absolute;
+                    right: 10px;
+                    top: 5px;
+                    opacity: 1;
+                    transition: opacity 0.3s linear;
+                    cursor: pointer;
+                }
+            }
+
+            .btnLogin{
+                width: 100px;
+                aspect-ratio: 2;
+                background: none;
+                border: none;
+                font-size: 1.1rem;
+                font-family: sans-serif;
+                box-shadow: 1px 1px 5px rgb(0, 0, 0);
+                border-radius: 10px;
+                color: rgb(0, 0, 0);
+                opacity: 0.3;
+                transition: opacity 0.2s linear;
+                cursor: pointer;
+
+                &:hover{
+                    opacity: 1;
+                }
+            }
+        }
+
+        .register{
+            font-family: sans-serif;
+            color: rgb(0, 0, 0);
+            font-size: 1.1rem;
+            
+
+            a{
+                color: rgb(210, 209, 209);
+                text-decoration: none;
+                transition: color 0.3s linear;
+                position: relative;
+                overflow-x: hidden;
+
+                &:hover{
+                    color: rgb(0, 247, 255);
+                }
+            }
+        }
+    }
+}

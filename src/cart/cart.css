@@ -1,0 +1,172 @@
+.mainContainerCart{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    padding: 50px 30px 50px 30px ;
+    gap: 10px;
+
+    .allProducts{
+        width: 50%;
+        height: 100%;
+        box-shadow: 0 0 5px black;
+        border-radius: 5px;
+
+        .containerCart{
+            width: 100%;
+            height: 100%;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            scrollbar-width: thin;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 50px 20px 50px;
+            gap: 30px;
+            
+
+            .itemC{
+                width: 100%;
+                height: 150px;
+                list-style-type: none;
+                display: flex;
+                align-items: center;
+                border-radius: 10px;
+                box-shadow: 3px 3px 5px black;
+
+                .itemContainer{
+                    display: flex;
+                    align-items: center;
+                    width: 100%;
+                    height: 100%;
+                    padding: 5px;
+                }
+                
+
+                .imageC{
+                    width: 150px;
+                    height: 150px;
+
+                    img{
+                        padding: 10px;
+                        width: 150px;
+                        height: 150px;
+                        object-fit: contain;
+                    }
+                }
+
+                .info{
+                    width: 100%;
+                    align-content: center;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    span{
+                        font-family: sans-serif;
+                        font-size: 0.9rem;
+                    }
+                }
+
+                .buttonsAction{
+                    width: 200px;
+                    height: 200px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    button{
+                        font-size: 1.2rem;
+                        width: 100px;
+                        height: 100px;
+                        background: none;
+                        border: none;
+                        box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.137);
+                        border-radius: 10px;
+                        cursor: pointer;
+                        position: relative;
+                        overflow: hidden;
+
+                        &::before{
+                            content: '';
+                            width: 100%;
+                            height: 100%;
+                            position: absolute;
+                            left: 0;
+                            top: 0;
+                            background: rgb(231, 140, 140);
+                            z-index: -1;
+                            border-radius: 10px;
+                            transform: translateX(-100%);
+                            transition: transform 0.2s linear;
+                        }
+
+                        &:hover::before{
+                            transform: translateX(0%);
+                        }
+
+                        &:hover{
+                            box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.413);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .totalProducts{
+        width: 50%;
+        height: 250px;
+        box-shadow: 0 0 5px black;
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        font-family: sans-serif;
+
+        .totalP{
+            width: 100%;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            span{
+                font-size: 1.5rem;
+            }
+        }
+        .buyBtn{
+            width: 100%;
+            height: 50%;
+            display: flex;
+            align-items: end;
+            justify-content: end;
+
+            button{
+                width: 150px;
+                aspect-ratio: 2;
+                font-size: 1.3rem;
+                background: none;
+                border: none;
+                border-radius: 10px;
+                cursor: pointer;
+                border: 1px solid rgba(0, 0, 0, 0.256);
+                box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.218),
+                            5px 5px 4px rgba(0, 0, 0, 0.485);
+                transition: transform 0.1s linear;
+
+                img{
+                    width: 50px;
+                }
+                
+                &:hover{
+                    transform: scale(0.95);
+                }
+
+                &:active{
+                    transform: scale(0.98);
+                }
+            }
+        }
+    }
+
+}

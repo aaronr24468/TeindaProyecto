@@ -1,0 +1,407 @@
+.mainItemContent{
+    overflow-x: hidden;
+    .head{
+        width: 100vw;
+        height: 6vh;
+        border: 1px solid black;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 30px 0 30px;
+        box-shadow: 0 2px 15px black;
+        
+
+        .logo{
+            width: 55px;
+            border-radius: 50%;
+            user-select: none;
+        }
+
+        .searchSection{
+            width: 35%;
+            height: 5vh;
+            display: flex;
+            align-items: center;
+
+            .formInput{
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+
+                input{
+                    width: 100%;
+                    height: 80%;
+                    font-size: 1.1rem;
+                    outline: none;
+                    padding: 0 5px 0 15px;
+                    border-radius: 20px 0 0 20px;
+                    border: 1px solid gray;
+                }
+
+                button{
+                    width: 70px;
+                    height: 80%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 0 20px 20px 0;
+                    outline: none;
+                    border: 1px solid gray;
+
+                    img{
+                        width: 30px;
+                    }
+                }
+            }
+        }
+
+        .nav{
+            width: 40px;
+            height: 40px;
+            position: relative;
+
+            .profileSettings{
+                width: 100%;
+                height: 100%;
+                border-radius: 50%;
+                border: none;
+                background: url('../assets//No_image.jpg'), no-repeat;
+                background-size: cover;
+                z-index: 5;
+
+                .photoSelect{
+                    width: auto;
+                    height: auto;
+
+                    
+                }
+               .profilePhoto{
+                    width: 100%;
+                    aspect-ratio: 1;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    background: none;
+                    cursor: pointer;
+                }
+            }
+
+            .listaOptions{
+                width: 150px;
+                height: auto;
+                box-shadow: 5px 5px 10px black;
+                position: absolute;
+                right: 0;
+                top: 55px;
+                border-radius: 10px;
+                background: rgb(255, 255, 255);
+                padding: 20px;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+                transform: translateX(200%);
+                transition: transform 0.3s linear;
+                z-index: 1000;
+
+                li{
+                    list-style-type: none;
+                    width: 100%;
+                    height: 30px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 5px;
+                    cursor: pointer;
+                    
+
+                    a{
+                        width: 100%;
+                        height: 100%;
+                        text-decoration: none;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-family: sans-serif;
+                        font-size: 1.1rem;
+                    }
+
+                    &:hover{
+                        background: #e2e2e2;
+                    }
+                }
+            }
+            .listaOptions[showI='show']{
+                transform: translateX(0%);
+            }
+        }
+    }
+
+    .itemContent{
+        width: 100vw;
+        height: auto;
+
+        .imgContainer{
+            width: 100%;
+            height: 700px;
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            padding: 20px;
+           
+
+            .showPhotos{
+                width: 50%;
+                height: 100%;
+                display: flex;
+                flex-direction: row;
+
+                .showImage{
+                    width: 100%;
+                    height: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    order: 2;
+                    padding: 100px;
+
+                    .mainImageUser{
+                        width: 100%;
+                        aspect-ratio: 1;
+                        object-fit: contain;
+
+                        @media (width <= 1200px){
+                           width: 70%;
+                        }
+                        @media (width <= 900px){
+                            width: 80%;
+                        }
+                    }
+                }
+                
+
+                .selectPhoto{
+                    width: 150px;
+                    height: 100%;
+                    order: 1;
+
+                    .listaImages{
+                        width: 100%;
+                        height: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        padding: 30px;
+                        overflow-y: scroll;
+                        scrollbar-width: thin;
+                        overflow-x: hidden;
+                        gap: 20px;
+
+                        .photoItem{
+                            width: auto;
+                            height: auto;
+                            list-style-type: none;
+
+                            .images{
+                                width: 80px;
+                                aspect-ratio: 1;
+                                object-fit: contain;
+                                
+                            }
+
+                            &:hover{
+                                transform: scale(1.05);
+                            }
+                        }
+                    }
+                }
+
+                @media (max-width: 1200px){
+                    width: 100%;
+                }
+            }
+            .showInfo{
+                width: 50%;
+                height: 100%;
+                
+                font-family: sans-serif;
+                display: flex;
+
+                .info{
+                    width: 100%;
+                    height: auto;
+                    padding: 70px 30px 0 30px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .nameItem{
+                        font-size: 1.3rem;
+                        font-weight: bold;
+
+                        @media (width <= 1000px){
+                            font-size: 1.1rem;
+                        }
+                    }
+                    .fabricantItem{
+                        font-size: 0.9rem;
+                    }
+
+                    .descriptionItem{
+                        width: 100%;
+                        height: 40px;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 10px;
+                    }
+
+                    .eventDescription{
+                        display: flex;
+                        align-items: center;
+                        gap: 20px;
+                        
+                            .descriptionSelector {
+                                font-size: 1.4rem;
+                            }
+                        
+                            .showDescription {
+                                width: auto;
+                                background: none;
+                                border: none;
+                                cursor: pointer;
+                                transition: transform 0.3s linear;
+                                border: solid 1px rgba(0, 0, 0, 0.367);
+                                border-radius: 3px;
+                        
+                                img {
+                                    width: 30px;
+                                }
+
+                                &:hover{
+                                    transform: scale(1.1);
+                                    border: solid 1px rgb(0, 0, 0);
+                                }
+                            }
+                    }
+
+                    .descriptionData{
+                        display: none;
+                        font-size: clamp(0.2rem, 1rem, 0.9rem);
+                        padding: 0 0 50px 0;
+                    }
+                    .descriptionData[showMore="true"]{
+                        display: block;
+                    }
+                    
+
+                }
+
+
+                .priceSend{
+                    width: 300px;
+                    height: fit-content;
+                    padding: 30px 30px 30px 30px;
+                    border: 1px solid #bbbbbb;
+                    background: #ebebeb;
+                    border-radius: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+
+                    .price{
+                        font-size: 1.5rem;
+                        font-weight: bold;
+                    }
+
+                    .send{
+                        width: 100%;
+                        height: auto;
+                        
+                        p{
+                            font-size: 0.9rem;
+                        }
+                    }
+                    .buttonsAction{
+                        width: 100%;
+                        height: auto;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 10px;
+                        
+                        .btnAction{
+                            width: 100%;
+                            aspect-ratio: 4;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            border-radius: 10px;
+                            border: none;
+                            box-shadow: 0 0 5px black;
+
+                            img{
+                                width: 30px;
+                            }
+                        }
+
+                        .cartItem{
+                            background: none;
+                            position: relative;
+                            z-index: 1;
+                            overflow: hidden;
+
+                            &::before{
+                                content: "";
+                                position: absolute;
+                                width: 100%;
+                                height: 100%;
+                                background: yellow;
+                                left: 0;
+                                top: 0;
+                                z-index: -1;
+                                transform: translateY(110%);
+                                transition: transform 0.2s linear;
+                            }
+
+                            &:hover::before{
+                                transform: translateY(0%);
+                            }
+                        }
+
+                        .buyItem{
+                            background: none;
+                            position: relative;
+                            z-index: 1;
+                            overflow: hidden;
+
+                            &::before{
+                                content: "";
+                                position: absolute;
+                                width: 100%;
+                                height: 100%;
+                                background: rgb(0, 187, 255);
+                                left: 0;
+                                top: 0;
+                                z-index: -1;
+                                transform: translateY(110%);
+                                transition: transform 0.2s linear;
+                            }
+
+                            &:hover::before{
+                                transform: translateY(1%);
+                            }
+                        }
+                    }
+                }
+
+                @media (max-width: 1200px){
+                    width: 100%;
+                }
+            }
+
+            @media (max-width: 1200px){
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    }
+}

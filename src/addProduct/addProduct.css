@@ -1,0 +1,109 @@
+.containerAdd {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .formInput {
+        box-shadow: 0 0 5px black;
+        border-radius: 10px;
+        width: fit-content;
+        height: fit-content;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .Data {
+            width: 100%;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .mainData {
+                width: 100%;
+                height: auto;
+                display: grid;
+                grid-template-rows: 50px 50px 50px;
+                grid-template-areas:
+                    "name name name model model model"
+                    "color color color weight weight weight"
+                    "price price category category fabricant fabricant";
+
+                input {
+                    font-size: 1rem;
+                    font-family: sans-serif;
+                }
+
+                .name {
+                    grid-area: name;
+                    padding: 10px;
+                }
+
+                .model {
+                    grid-area: model;
+                    padding: 10px;
+                }
+
+                .color {
+                    grid-area: color;
+                    padding: 10px;
+                }
+
+                .weight {
+                    grid-area: weight;
+                    padding: 10px;
+                }
+
+                .price {
+                    grid-area: price;
+                    padding: 10px;
+                }
+
+                .category {
+                    grid-area: category;
+                    padding: 10px;
+                }
+
+                .fabricant {
+                    grid-area: fabricant;
+                    padding: 10px;
+                }
+            }
+
+            .description {
+                width: 100%;
+                height: 150px;
+
+                .objectDescription {
+                    font-family: sans-serif;
+                    width: 100%;
+                    height: 100%;
+                    font-size: 1rem;
+                }
+            }
+        }
+
+        .selectImages {
+            width: 100%;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btnSend{
+            width: 100%;
+            height: auto;
+            display: flex;
+            justify-content: center;
+
+            .uploadP{
+                width: 200px;
+                aspect-ratio: 5;
+            }
+        }
+    }
+}
