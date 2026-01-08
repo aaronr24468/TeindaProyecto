@@ -64,7 +64,7 @@ export const MainStore = ({}) =>{
     const sliderItems = useCallback(async() =>{
         try {
 
-            const items = await fetch('http://localhost:8080/v16/store/sliderItems',{
+            const items = await fetch('https://apitienda-fibr.onrender.com/v16/store/sliderItems',{
                 method: 'get',
                 headers: {
                     "Authorization": `bearer ${localStorage.getItem('keyStore')}`,
@@ -73,7 +73,7 @@ export const MainStore = ({}) =>{
             }).then((data) => data.json())
             setItem(items)
 
-            const userPhoto = await fetch('http://localhost:8080/v16/store/getUser/photo',{
+            const userPhoto = await fetch('https://apitienda-fibr.onrender.com/v16/store/getUser/photo',{
                 method: "get",
                 headers: {
                     "Authorization": `bearer ${localStorage.getItem('keyStore')}`,

@@ -13,7 +13,7 @@ export const CartShop = ({ }) => {
         const indexItem = event.target[0].value
         console.log(indexItem)
 
-        const userData = await fetch('http://localhost:8080/v16/store/getUser/photo', {
+        const userData = await fetch('https://apitienda-fibr.onrender.com/v16/store/getUser/photo', {
             method: 'get',
             headers: {
                 'Content-Type': 'Application/json',
@@ -22,7 +22,7 @@ export const CartShop = ({ }) => {
         }).then((data) => data.json())
         const idUser = userData[0].user.id;
 
-        const response  = await fetch('http://localhost:8080/v16/store/deleteCartList',{
+        const response  = await fetch('https://apitienda-fibr.onrender.com/v16/store/deleteCartList',{
             method: 'post',
             headers: {
                 "Content-Type":"Application/json",
@@ -42,7 +42,7 @@ export const CartShop = ({ }) => {
 
     const getCartItems = useCallback(async () => {
         try {
-            const userData = await fetch('http://localhost:8080/v16/store/getUser/photo', {
+            const userData = await fetch('https://apitienda-fibr.onrender.com/v16/store/getUser/photo', {
                 method: 'get',
                 headers: {
                     'Content-Type': 'Application/json',
@@ -51,7 +51,7 @@ export const CartShop = ({ }) => {
             }).then((data) => data.json())
             const idUser = userData[0].user.id;
 
-            const cartP = await fetch('http://localhost:8080/v16/store/getCart', {
+            const cartP = await fetch('https://apitienda-fibr.onrender.com/v16/store/getCart', {
                 method: 'post',
                 headers: {
                     'Content-Type': 'Application/json',
@@ -59,7 +59,7 @@ export const CartShop = ({ }) => {
                 },
                 body: JSON.stringify({ idUser })
             }).then((data) => data.json());
-            console.log(cartP);
+            //console.log(cartP);
             setItems(cartP)
             let sumT = 0;
             cartP.map((element) => {
@@ -81,6 +81,7 @@ export const CartShop = ({ }) => {
             getCartItems();
         }
     }, [])
+    
     return (
         <>
             <div className="mainContainerCart">

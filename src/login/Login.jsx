@@ -13,14 +13,14 @@ export const LoginState = ({}) =>{
         const username = event.target[0].value;
         const password = event.target[1].value;
         
-        const key = await fetch('http://localhost:8080/login',{
+        const key = await fetch('https://apitienda-fibr.onrender.com/login',{
             method: 'post',
             headers:{
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({username, password})
         }).then((data) => data.json())
-        console.log(key.token)
+        //console.log(key.token)
         key === "unauthorized"? alert("username or wrong password"): (localStorage.setItem('keyStore', key.token), navigate('/store'));
     }
 
@@ -39,7 +39,7 @@ export const LoginState = ({}) =>{
 
     useEffect(() =>{
         const key = localStorage.getItem('keyStore')
-        console.log(key)
+        //console.log(key)
         if(key === null){
             //console.log('entra')
         }else{

@@ -24,11 +24,11 @@ export const RegisterUser = ({}) =>{
             username: event.target[3].value,
             password: event.target[4].value
         }
-        const jsonData = JSON.stringify(data)
+        //const jsonData = JSON.stringify(data)
         const formData = new FormData();
         formData.append('image', image)
 
-        const response = await fetch('http://localhost:8080/register',{
+        const response = await fetch('https://apitienda-fibr.onrender.com/register',{
             method: 'post',
             headers: {
                 'Content-Type':'application/json'

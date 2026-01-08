@@ -25,7 +25,7 @@ export const EditProduct = () => {
             description: event.target[7].value
         }
         try {
-            const response = await fetch(`http://localhost:8080/v16/store/edit/${id}`, {
+            const response = await fetch(`https://apitienda-fibr.onrender.com/v16/store/edit/${id}`, {
                 method: 'post',
                 headers: {
                     "Authorization": `bearer ${localStorage.getItem('keyStore')}`,
@@ -78,7 +78,7 @@ export const EditProduct = () => {
 
     const allProducts = useCallback(async () => {
         try {
-            const products = await fetch('http://localhost:8080/v16/store', {
+            const products = await fetch('https://apitienda-fibr.onrender.com/v16/store', {
                 method: 'get',
                 headers: {
                     'Authorization': `bearer ${localStorage.getItem('keyStore')}`,

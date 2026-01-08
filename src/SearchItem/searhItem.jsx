@@ -12,12 +12,12 @@ export const SearchItem = ({ }) => {
     const { search } = useParams();
 
     window.addEventListener('popstate', () => { // se crea evento para detectar si el usuario le da a la pagina anterior o adelante para decirle que recarge la pagina
-        window.location.reload() //recargamos la pagina
+        window.location.reload(); //recargamos la pagina
     })
 
     const searchD = async (event) => {
         event.preventDefault();
-        const data = event.target[0].value
+        const data = event.target[0].value;
         if (data === '' || data === " ") {
             // si el input del usuario esta vacio o con espacios sin ningun caracter entra aqui y no hace nada
         } else {
@@ -61,7 +61,7 @@ export const SearchItem = ({ }) => {
         ////////////////////codigo para consegir imagen de usuario logeado/////////////////////
 
         //hacemos fetch para obtener la foto del usuario, se manda el token y se usa la ruta que se creo para que nos entregue la info el token(JWT)
-        const userPhoto = await fetch('http://localhost:8080/v16/store/getUser/photo', {
+        const userPhoto = await fetch('https://apitienda-fibr.onrender.com/v16/store/getUser/photo', {
             method: "get",
             headers: {
                 "Authorization": `bearer ${localStorage.getItem('keyStore')}`,
@@ -76,7 +76,7 @@ export const SearchItem = ({ }) => {
         ///////////////////codigo para conseguir la primera busqueda del usuario///////////////////////////
 
         // realizamos un fetch para pedir la informacion en base a lo que el usuario busque y la api filtra y nos entrega el resultado de busqueda
-        const dataS = await fetch(`http://localhost:8080/v16/store/search/${search}`, {
+        const dataS = await fetch(`https://apitienda-fibr.onrender.com/v16/store/search/${search}`, {
             method: 'post',
             headers: {
                 "Authorization": `bearer ${localStorage.getItem('keyStore')}`,
@@ -144,7 +144,6 @@ export const SearchItem = ({ }) => {
                                                         <h4>${element.price}</h4>
                                                     </section>
                                                 </div>
-
                                             </a>
 
                                         </li>

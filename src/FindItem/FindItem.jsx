@@ -68,7 +68,7 @@ export const FindItem = ({ }) => {
     ////////////////////////////////////agregamos el producto a el carrito del usuario////////////////////////////////////
     const cartProduct = async (event) => {
         try {
-            const userData = await fetch('http://localhost:8080/v16/store/getUser/photo', {
+            const userData = await fetch('https://apitienda-fibr.onrender.com/v16/store/getUser/photo', {
                 method: 'get',
                 headers: {
                     'Content-Type': 'Application/json',
@@ -77,8 +77,7 @@ export const FindItem = ({ }) => {
             }).then((data) => data.json())
             const idUser = userData[0].user.id;
             const idProduct = items.id;
-
-            const response = await fetch('http://localhost:8080/v16/store/addCart', {
+            const response = await fetch('https://apitienda-fibr.onrender.com/v16/store/addCart', {
                 method: 'post',
                 headers: {
                     'Content-Type': 'Application/json',
@@ -101,7 +100,7 @@ export const FindItem = ({ }) => {
     const requestData = useCallback(async () => {
         ////////////////////codigo para consegir imagen de usuario logeado/////////////////////
         //hacemos fetch para obtener la foto del usuario, se manda el token y se usa la ruta que se creo para que nos entregue la info el token(JWT)
-        const userPhoto = await fetch('http://localhost:8080/v16/store/getUser/photo', {
+        const userPhoto = await fetch('https://apitienda-fibr.onrender.com/v16/store/getUser/photo', {
             method: "get",
             headers: {
                 "Authorization": `bearer ${localStorage.getItem('keyStore')}`,
@@ -115,7 +114,7 @@ export const FindItem = ({ }) => {
         ///////////////////fetching item///////////////////////////////////////////////////
 
         //console.log(id)
-        const itemD = await fetch(`http://localhost:8080/v16/store/product/${id}`, {
+        const itemD = await fetch(`https://apitienda-fibr.onrender.com/v16/store/product/${id}`, {
             method: 'get',
             headers: {
                 "Content-Type": "application/json",
