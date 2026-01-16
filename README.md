@@ -5,6 +5,20 @@ Este proyecto forma parte de un sistema full-stack donde el frontend y backend
 se encuentran desacoplados.
 
 ---
+## 🚀 Demo en Producción
+
+- Frontend: https://tienda-b7dba.firebaseapp.com
+
+---
+## 🔑 Usuarios de prueba
+
+Para probar la aplicación sin necesidad de registrarse, puedes usar las siguientes credenciales:
+
+### Usuario estándar
+- Username: sabanita18
+- Password: Sabanita18
+
+---
 
 ## 🚀 Funcionalidades
 
